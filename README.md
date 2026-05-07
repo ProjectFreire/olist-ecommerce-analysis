@@ -415,7 +415,7 @@ Além do desenvolvimento técnico, o projeto permitiu compreender como indicador
 ## 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/olist-ecommerce-analysis.git
+git clone https://github.com/ProjectFreire/olist-ecommerce-analysis
 ```
 
 ---
